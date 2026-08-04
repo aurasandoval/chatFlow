@@ -1,0 +1,19 @@
+{
+  "name": "chatflow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^2.13.0"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.10"
+  }
+}
